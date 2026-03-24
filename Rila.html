@@ -1,0 +1,111 @@
+﻿<!DOCTYPE html>
+<html lang="bg">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="description" content="Национален парк Рила - най-високата планина на Балканите.">
+        <meta name="keywords" content="Рила, национален парк, Мусала, Седемте рилски езера, туризъм">
+        <meta name="author" content="Вашето Име">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <link rel="stylesheet" type="text/css" href="Rila.css">
+        <title>Национален парк „Рила“</title>
+    </head>
+    <body>
+        <header>
+            
+
+            <div id="navContainer" class="navContainer">
+                <nav id="navBar">
+                    <div class="navButton" onclick="location.href='index.html'"><a href="index.html">Начало</a></div>
+                    <div class="navButton onPageButton" onclick="location.href='rila.html'"><a href="rila.html">НП Рила</a></div>
+                    <div class="navButton" onclick="location.href='pirin.html'"><a href="pirin.html">НП Пирин</a></div>
+                    <div class="navButton" onclick="location.href='balkan.html'"><a href="balkan.html">Централен Балкан</a></div>
+                    <div class="navButton" onclick="location.href='rules.html'"><a href="rules.html">Правила в парка</a></div>
+                    <div class="navButton" onclick="location.href='kontakti.html'"><a href="kontakti.html">Контакти</a></div>
+                </nav>
+            </div>       
+<div id="headerPicture">
+                <div id="slider">
+                    <figure>
+                        <img src="rila panorama.jpg" alt="Панорама от Рила" height="300">
+                        <img src="musala peak..jpg" alt="Връх Мусала" height="300">
+                        <img src="sedemte rilski ezera.jpg" alt="Седемте рилски езера" height="300">
+                        <img src=" skakavitsa.jpg" alt="Водопад Скакавица" height="300">
+                        <img src=" rilski manastir.jpg" alt="Района на Рилския манастир" height="300">
+                    </figure>
+                </div>
+            </div>			
+        </header>
+
+        <main id="mainPaddingAdd">
+            
+            <h1>Добре дошли в Национален парк „Рила“</h1>
+            
+            <table style="width: 100%;">
+                <tr>
+                    <td style="vertical-align: top;"> 
+                        <p id="text1">
+                            Национален парк „Рила“ е най-големият национален парк в България и един от най-значимите в Европа. Разположен на територията на четири горски стопанства, паркът пази вековни гори, ледникови езера и уникално биоразнообразие. 
+                            Тук се издига най-високият връх на Балканския полуостров – **Мусала (2925 м)**.
+                        </p>
+                    </td>                
+                    <td>
+                        <img src=" karta na nacionalen park.webp" alt="Карта на парка" style="padding-left: 30px; width: 350px;">
+                    </td>
+                </tr>
+            </table>
+
+            <br><br>
+
+            <h2>Забележителности и биосфера</h2>
+            <table style="width: 100%;">
+                <tr>
+                    <td id="materialnaBazaHolder">
+                        <div id="materialnaBaza">
+                            <h3>Седемте рилски езера</h3>
+                            <p>Най-посещаваната група езера в България, разположени стъпаловидно в голям циркус.</p>
+                            
+                            <h3></h3>
+                            <p>Паркът е дом на над 1400 вида растения, дивата коза, мечката и вълка.</p>
+                        </div>
+                    </td>
+                    <td><img src="diva_koza.jpg" alt="Дива коза в Рила" style="width: 250px;"></td>
+                    <td><img src="rilski igliki.jpg" alt="Рилски иглика" style="width: 250px;"></td>
+                </tr>
+            </table>
+
+            <br><br>
+
+            <h2 id="text1">Важна информация за туристите</h2>
+            <p id="text1">
+                На територията на парка е строго забранено паленето на огън извън определените места, къмпингуването извън разрешените зони и замърсяването на водните басейни. Пазете природата, за да я има и за бъдещите поколения!
+            </p>
+        </main>
+
+        <div class="mainBackground" style="margin-top: -1000px; height: 1050px;"></div>
+
+        <script>
+            window.onscroll = function() { stickyHeader() };
+            
+            var navContainer = document.getElementById("navContainer");
+            var mainPaddingAdd = document.getElementById("mainPaddingAdd");
+            var sticky = navContainer.offsetTop;
+            
+            function stickyHeader() {
+                if (window.pageYOffset >= sticky) {
+                    navContainer.classList.add("sticky");
+                    mainPaddingAdd.classList.add("mainPaddingAdd");
+                } else {
+                    navContainer.classList.remove("sticky");
+                    mainPaddingAdd.classList.remove("mainPaddingAdd");
+                }
+            }
+        </script>
+
+        <footer>
+            <strong>Дирекция „Национален парк Рила“</strong> <br>
+            <strong>&copy; Vasilena Stoycheva</strong>
+        </footer>
+    </body>
+</html>

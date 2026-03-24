@@ -1,0 +1,45 @@
+/* Промени в основните цветове */
+body {
+    background-color: #e8f5e9; /* Светло зелено */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* По-модерен шрифт */
+}
+
+.mainBackground {
+    box-shadow: 0 0 100px 300px #c8e6c9;
+    background-color: #c8e6c9;
+}
+
+/* Навигация в зелено */
+#navBar {
+    background-color: #2e7d32; /* Наситено зелено */
+}
+
+#navButton {
+    border-bottom: solid 2px #1b5e20;
+}
+
+#navButton a {
+    color: white; /* Бял текст за контраст */
+}
+
+#navButton:hover, .onPageButton {
+    background-color: #4caf50;
+    border-bottom: solid 2px #ffffff;
+}
+
+/* Слайдър и Банер */
+#headerPicture {
+    width: 800px; /* Малко по-широк за баланс */
+    border: 5px solid #2e7d32;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Футър */
+footer {
+    background-color: #1b5e20;
+    box-shadow: 0px 0px 10px 10px #1b5e20;
+    color: white;
+}
+
+/* Стил за съдържанието */
+h1 { color: #1b5e20; }
